@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "space.ranzeplay.sleepplayerfilter.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SleepManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
